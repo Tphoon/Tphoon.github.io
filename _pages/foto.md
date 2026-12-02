@@ -6,15 +6,32 @@ gallery_serie1:
   - url: /assets/images/foto/HeyD_0.png
     image_path: /assets/images/foto/HeyD_0.png
     alt: "Beschreibung Bild 1"
-    title: "Konzept"
-  - url: /assets/images/foto/foto-02.jpg
-    image_path: /assets/images/foto/foto-02.jpg
+    title: "Konzept aus einem Alten IKEA-Katalog aus den 90ern"
+  - url: /assets/images/foto/HeyD_9.png
+    image_path: /assets/images/foto/HeyD_9.png
     alt: "Beschreibung Bild 2"
     title: "Bild 2"
-  - url: /assets/images/foto/foto-03.jpg
-    image_path: /assets/images/foto/foto-03.jpg
+  - url: /assets/images/foto/HeyD_10.png
+    image_path: /assets/images/foto/HeyD_10.png
     alt: "Beschreibung Bild 3"
     title: "Bild 3"
+  - url: /assets/images/foto/HeyD_1.png
+    image_path: /assets/images/foto/HeyD_1.png
+    alt: "Beschreibung Bild 4"
+    title: "Bild 4"
+  - url: /assets/images/foto/HeyD_6.png
+    image_path: /assets/images/foto/HeyD_6.png
+    alt: "Beschreibung Bild 5"
+    title: "Bild 5"
+  - url: /assets/images/foto/HeyD_2.png
+    image_path: /assets/images/foto/HeyD_2.png
+    alt: "Beschreibung Bild 6"
+    title: "Bild 6"
+  - url: /assets/images/foto/HeyD_4.png
+    image_path: /assets/images/foto/HeyD_4.png
+    alt: "Beschreibung Bild 7"
+    title: "Bild 7"
+    
 gallery_serie2:
   - url: /assets/images/foto/foto-04.jpg
     image_path: /assets/images/foto/foto-04.jpg
