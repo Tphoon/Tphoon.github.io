@@ -5,17 +5,18 @@ author_profile: true
 classes: wide
 ---
 
-Hallo, ich bin **Dein Name**.
+Hallo, ich bin **Johann**.
 
-Erzähle hier kurz, wer du bist, was du machst und was dich antreibt. Zwei bis drei Absätze reichen.
+Ich bin 23 Jahre alt, wohne derzeit in Mittweida und interessiere mich für alles rund um das Thema Film, Video, Virtual Production etc.
 
 ## Was ich mache
 
-Beschreibe deine Schwerpunkte, zum Beispiel Videoproduktion, Fotografie oder andere Tätigkeiten.
+Derzeit Studiere Ich Medientechnik in der Vertiefung Virtual Production im 5. Fachsemester an der Hochschule Mittweida.  
+Außerdem bin oder wahr ich Ehrenamtlich tätig Technikum Motorsport Mittweida (TMM) oder dem Museum meiner Heimatstadt.
 
-## Ausrüstung und Werkzeuge
+## Programme mit denen schon gearbeitet Habe
 
-Optional: Kamera, Schnittprogramm, Software.
+Unreal Engine 5, Blender, Maya, Davinci Resolve, Ventuz 8, Photoshop, AfterEffects, OBS und sämtliche Office-Programme
 
 ## Kontakt
 
