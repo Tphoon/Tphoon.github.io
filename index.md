@@ -9,7 +9,7 @@ header:
   actions:
     - label: "Über mich"
       url: "/about/"
-excerpt: "Hallo, ich bin Dein Name. Hier zeige ich meine Videos, Fotos und Hobbys."
+excerpt: "Hallo, ich bin Johann. Hier zeige ich Videos und Fotos meiner Projekte, sowie einen Einblick in meine Hobbys."
 feature_row:
   - image_path: /assets/images/foto/foto-01.jpg
     alt: "Video"
