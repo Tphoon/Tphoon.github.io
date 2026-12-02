@@ -14,14 +14,9 @@ Q1 2026 - Produktion einer fiktiven Werbung im Rahmen des BLACKBOX VIRTUAL PRODU
 
 Tätigkeit: Kameraführung, Schnitt, Kommunikation und Set-Building
 
-## Zweites Video
+## Wettersendung
 
-Kurze Beschreibung.
+Q2 2026 - Erstellung mehrer Overlays für eine imaginäre Wettersendung in Ventuz 8 im 4. Semester
 
 {% include yt.html id="VIDEO_ID_2" title="Titel des zweiten Videos" %}
 
-## Drittes Video
-
-Kurze Beschreibung.
-
-{% include yt.html id="VIDEO_ID_3" title="Titel des dritten Videos" %}
