@@ -25,7 +25,7 @@ feature_row:
     url: "/foto/"
     btn_label: "Zu den Fotos"
     btn_class: "btn--primary"
-  - image_path: /assets/images/foto/foto-03.jpg
+  - image_path: /assets/images/foto/000025.JPG
     alt: "Hobby"
     title: "Hobby"
     excerpt: "Womit ich mich außerhalb des Studiums gerne beschäftige."
