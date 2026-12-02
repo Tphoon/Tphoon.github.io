@@ -30,10 +30,10 @@ gallery_serie2:
     title: "Bild 6"
 ---
 
-## Serie 1
+## Erstellung eines 3D-Sets für einen Hochschulexternen Kunden
 
-{% include gallery id="gallery_serie1" caption="Kurze Beschreibung der Serie." %}
+{% include gallery id="gallery_serie1" caption="3D Raum erstellt mit der Unreal Engine 5" %}
 
-## Serie 2
+## Erstellung und Live-Abspielung von Einblendungen für das Medienforum Mittweida 2026
 
-{% include gallery id="gallery_serie2" caption="Kurze Beschreibung der Serie." %}
+{% include gallery id="gallery_serie2" caption="Pre-roll für den Livestream des Medieform Mittweida 2026 in Ventuz 8" %}
