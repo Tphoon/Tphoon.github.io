@@ -16,7 +16,7 @@ Tätigkeit: Kameraführung, Schnitt, Kommunikation und Set-Building
 
 ## Wettersendung
 
-Q2 2026 - Erstellung mehrer Overlays für eine imaginäre Wettersendung in Ventuz 8 im 4. Semester
+Q2 2026 - Erstellung mehrer, Live-editierbarer Overlays für eine imaginäre Wettersendung in Ventuz 8 im 4. Semester
 
-{% include yt.html id="VIDEO_ID_2" title="Titel des zweiten Videos" %}
+{% include yt.html id="HgjmX_ciHwg" title="Wettersendung in Ventuz" %}
 
