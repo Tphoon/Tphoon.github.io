@@ -3,10 +3,10 @@ title: "Foto"
 permalink: /foto/
 excerpt: "Meine Fotoserien. Klicke auf ein Bild, um es zu vergrößern."
 gallery_serie1:
-  - url: /assets/images/foto/foto-01.jpg
-    image_path: /assets/images/foto/foto-01.jpg
+  - url: /assets/images/foto/HeyD_0.png
+    image_path: /assets/images/foto/HeyD_0.png
     alt: "Beschreibung Bild 1"
-    title: "Bild 1"
+    title: "Konzept"
   - url: /assets/images/foto/foto-02.jpg
     image_path: /assets/images/foto/foto-02.jpg
     alt: "Beschreibung Bild 2"
