@@ -11,7 +11,7 @@ header:
       url: "/about/"
 excerpt: "Hallo, ich bin Johann. Hier zeige ich Videos und Fotos meiner Projekte, sowie einen Einblick in meine Hobbys."
 feature_row:
-  - image_path: /assets/images/foto/foto-01.jpg
+  - image_path: /assets/images/foto/Preview2.jpg
     alt: "Video"
     title: "Video"
     excerpt: "Meine neuesten Videoprojekte."
@@ -28,7 +28,7 @@ feature_row:
   - image_path: /assets/images/foto/foto-03.jpg
     alt: "Hobby"
     title: "Hobby"
-    excerpt: "Woran ich außerhalb der Arbeit gerne tüftle."
+    excerpt: "Womit ich mich außerhalb des Studiums gerne beschäftige."
     url: "/hobby/"
     btn_label: "Zu den Hobbys"
     btn_class: "btn--primary"
