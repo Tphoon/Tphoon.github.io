@@ -43,7 +43,7 @@ gallery_serie2:
     title: "Bild 9"
 ---
 
-## Erstellung eines 3D-Sets für einen Hochschulexternen Kunden
+## Erstellung eines 3D-Sets für einen hochschulexternen Kunden
 
 {% include gallery id="gallery_serie1" caption="3D Raum erstellt mit der Unreal Engine 5" %}
 
