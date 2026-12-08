@@ -29,11 +29,11 @@ gallery_hobby:
     title: "Hobby Bild 6"
 
 gallery_hobby2:
-  - url: /assets/images/hobby/Kol_1.png
+  - url: /assets/images/foto/Kol_1.png
     image_path: /assets/images/foto/Kol_1.png
     alt: "Hobby Bild 1"
     title: "Hobby Bild 1"
-  - url: /assets/images/hobby/Kol_3.png
+  - url: /assets/images/foto/Kol_3.png
     image_path: /assets/images/foto/Kol_3.png
     alt: "Hobby Bild 2"
     title: "Hobby Bild 2"
