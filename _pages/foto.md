@@ -33,18 +33,14 @@ gallery_serie1:
     title: "Bild 7"
     
 gallery_serie2:
-  - url: /assets/images/foto/foto-04.jpg
-    image_path: /assets/images/foto/foto-04.jpg
-    alt: "Beschreibung Bild 4"
-    title: "Bild 4"
-  - url: /assets/images/foto/foto-05.jpg
-    image_path: /assets/images/foto/foto-05.jpg
-    alt: "Beschreibung Bild 5"
-    title: "Bild 5"
-  - url: /assets/images/foto/foto-06.jpg
-    image_path: /assets/images/foto/foto-06.jpg
-    alt: "Beschreibung Bild 6"
-    title: "Bild 6"
+  - url: /assets/images/foto/Ven_1.png
+    image_path: /assets/images/foto/Ven_1.png
+    alt: "Beschreibung Bild 8"
+    title: "Bild 8"
+  - url: /assets/images/foto/Ven_2.png
+    image_path: /assets/images/foto/Ven_2.png
+    alt: "Beschreibung Bild 9"
+    title: "Bild 9"
 ---
 
 ## Erstellung eines 3D-Sets für einen Hochschulexternen Kunden
