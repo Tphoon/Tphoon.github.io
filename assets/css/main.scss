@@ -326,3 +326,41 @@ hr {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+.yt-consent__btn {
+  isolation: isolate;
+  overflow: hidden;
+}
+
+/* Vorschaubild füllt das Feld und wird mittig zugeschnitten */
+.yt-consent__thumb {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  object-fit: cover;
+  object-position: center;
+  filter: brightness(0.55);
+  transition: filter 0.25s ease, transform 0.4s ease;
+}
+.yt-consent__btn:hover .yt-consent__thumb,
+.yt-consent__btn:focus-visible .yt-consent__thumb {
+  filter: brightness(0.7);
+  transform: scale(1.03);
+}
+
+/* Play-Symbol und Texte liegen über dem Bild */
+.yt-consent__btn::before,
+.yt-consent__btn > :not(.yt-consent__thumb) {
+  position: relative;
+  z-index: 1;
+}
+
+/* Weißer Text, solange ein Vorschaubild da ist */
+.yt-consent__thumb ~ strong,
+.yt-consent__thumb ~ span {
+  color: $on-accent;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.6);
+}
