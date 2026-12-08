@@ -10,6 +10,7 @@ $teal:      #ffffff;   /* Seitenhintergrund */
 $white:     #724cf9;   /* Text */
 $mint:      #724cf9;   /* Links, Hover, Hervorhebungen */
 $violet:    #724cf9;   /* Buttons, Akzente */
+$on-accent: #ffffff;   /* Text und Symbole AUF violetten Flächen (Buttons, Markierung) */
 
 /* Variablen für das Theme (müssen VOR dem Import stehen) */
 $background-color:            $teal;
@@ -37,6 +38,16 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Seitenleiste (Profil) nicht mehr ausgegraut: Das Theme setzt sie auf 75 % Deckkraft */
+.sidebar {
+  opacity: 1;
+}
+
+/* Kein "Permalink"-Symbol mehr neben den Überschriften */
+.page__content .header-link {
+  display: none;
+}
+
 body {
   background-color: $teal;
   color: $white;
@@ -46,7 +57,7 @@ body {
 
 ::selection {
   background: $violet;
-  color: $white;
+  color: $on-accent;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -128,7 +139,7 @@ hr {
   background-color: $violet;
 }
 .greedy-nav button:hover {
-  background-color: mix($white, $violet, 15%);
+  background-color: mix($on-accent, $violet, 15%);
 }
 .greedy-nav .hidden-links {
   background-color: $aubergine;
@@ -145,7 +156,7 @@ hr {
 .navicon,
 .navicon:before,
 .navicon:after {
-  background: $white;
+  background: $on-accent;
 }
 
 /* ==========================================================================
@@ -154,15 +165,15 @@ hr {
 .btn,
 .btn--primary {
   background-color: $violet;
-  color: $white;
+  color: $on-accent;
   border-radius: 6px;
   font-weight: 600;
   transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 .btn:hover,
 .btn--primary:hover {
-  background-color: mix($white, $violet, 15%);
-  color: $white;
+  background-color: mix($on-accent, $violet, 15%);
+  color: $on-accent;
   text-decoration: none;
   transform: translateY(-1px);
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
@@ -172,7 +183,7 @@ hr {
    Startseite (Hero und Kacheln)
    ========================================================================== */
 .page__hero--overlay {
-  background-color: $aubergine !important;
+  background-color: $violet !important;
 }
 .page__hero--overlay .page__lead,
 .page__hero--overlay .page__title {
@@ -180,10 +191,18 @@ hr {
 }
 
 .feature__item .archive__item-teaser {
+  aspect-ratio: 4 / 3;            /* alle Kachelbilder gleich groß (z. B. 16 / 9 oder 1 / 1) */
   border-radius: 10px;
   overflow: hidden;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.feature__item .archive__item-teaser img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;              /* mittig zuschneiden, damit Texte auf gleicher Höhe stehen */
+  object-position: center;
 }
 .feature__item:hover .archive__item-teaser {
   transform: translateY(-3px);
@@ -216,6 +235,13 @@ hr {
 .author__avatar img {
   border: 3px solid $violet;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+}
+/* Größeres Profilbild am Desktop (vorher max. 110 px, jetzt volle Breite der Seitenleiste) */
+@include breakpoint($large) {
+  .author__avatar img {
+    width: 100%;
+    max-width: 100%;
+  }
 }
 .author__urls.social-icons i,
 .author__urls.social-icons .svg-inline--fa,
@@ -284,7 +310,7 @@ hr {
 .yt-consent__btn:hover::before,
 .yt-consent__btn:focus-visible::before {
   transform: scale(1.08);
-  background-color: mix($white, $violet, 15%);
+  background-color: mix($on-accent, $violet, 15%);
 }
 .yt-consent__btn strong {
   font-size: 1.1em;
