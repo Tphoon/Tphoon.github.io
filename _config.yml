@@ -19,7 +19,7 @@ author:
   avatar: "/assets/images/foto/Profile_1.JPG"
   location: "Mittweida, Deutschland"
   links:
-    - label: "E-Mail"
+    - label: "johann4kluge@gmail.com"
       icon: "fas fa-fw fa-envelope"
       url: "mailto:johann4kluge@gmail.com"
 
