@@ -18,10 +18,10 @@ feature_row:
     url: "/video/"
     btn_label: "Zu den Videos"
     btn_class: "btn--primary"
-  - image_path: /assets/images/foto/foto-02.jpg
+  - image_path: /assets/images/foto/HeyD_7.png
     alt: "Foto"
     title: "Foto"
-    excerpt: "Bildergalerien aus verschiedenen Serien."
+    excerpt: "Bildergalerien von verschiedenen Hochschulprojekten."
     url: "/foto/"
     btn_label: "Zu den Fotos"
     btn_class: "btn--primary"
