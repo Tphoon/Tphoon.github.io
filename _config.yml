@@ -18,17 +18,11 @@ author:
   name: "Johann Kluge"
   avatar: "/assets/images/avatar.jpg"
   bio: "Kurzer Satz über dich."
-  location: "Chemnitz, Deutschland"
+  location: "Mittweida, Deutschland"
   links:
     - label: "E-Mail"
       icon: "fas fa-fw fa-envelope"
-      url: "mailto:deine@mail.de"
-    - label: "YouTube"
-      icon: "fab fa-fw fa-youtube"
-      url: "https://www.youtube.com/@DEINKANAL"
-    - label: "Instagram"
-      icon: "fab fa-fw fa-instagram"
-      url: "https://www.instagram.com/DEINNAME"
+      url: "mailto:johann4kluge@gmail.com"
 
 # ---------- Footer (Impressum und Datenschutz müssen von jeder Seite erreichbar sein) ----------
 footer:
