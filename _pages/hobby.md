@@ -41,13 +41,13 @@ gallery_hobby2:
 
 ## Fotografie
 
-Neben meinem Studium beschäftige ich mich unteranderem auch noch mit analoger Fotografie
+Neben meinem Studium beschäftige ich mich unter anderem auch noch mit analoger Fotografie.
 
 {% include gallery id="gallery_hobby" caption="Analoge Fotografie." %}
 
 ## Ehrenamt
 
-Seit Acht Jahren bin ich außerdem Ehrenamtlich tätig im Heimatmuseum meiner Heimatstadt.  
-2020 habe ich dort selbst eine eigene Ausstellung mit von mir Kolorierten Bildern meiner Heimatstadt Stattgefunden:  
+Seit acht Jahren bin ich außerdem ehrenamtlich tätig im Museum meiner Heimatstadt.  
+2022 hatte ich dort sogar selbst Bilder für eine eigene Ausstellung koloriert.  
 
 {% include gallery id="gallery_hobby2" caption="Kolorierte Bilder." %}
