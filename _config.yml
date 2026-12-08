@@ -8,7 +8,7 @@ title: "Johann Kluge"                 # <- ANPASSEN
 title_separator: "-"
 name: "Johann"                  # <- ANPASSEN
 description: "Portfolio: Video, Foto und Hobbys"
-url: "https://tphoon.github.io"
+url: "https://klugesportfolio.de"
 baseurl: ""
 repository: "Tphoon/Tphoon.github.io"
 words_per_minute: 200
@@ -16,8 +16,7 @@ words_per_minute: 200
 # ---------- Autorenprofil (Seitenleiste auf der "Über mich"-Seite) ----------
 author:
   name: "Johann Kluge"
-  avatar: "/assets/images/avatar.jpg"
-  bio: "Kurzer Satz über dich."
+  avatar: "/assets/images/foto/Profile_1.JPG"
   location: "Mittweida, Deutschland"
   links:
     - label: "E-Mail"
