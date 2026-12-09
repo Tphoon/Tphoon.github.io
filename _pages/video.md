@@ -8,7 +8,7 @@ Die Videos werden erst nach einem Klick von YouTube geladen. Mehr dazu in der [D
 
 ## Virtual Production
 
-Q1 2026 - Produktion einer fiktiven Werbung im Rahmen des BLACKBOX VIRTUAL PRODUCTION Programms im 4. Semester
+Produktion einer fiktiven Werbung im Rahmen des BLACKBOX VIRTUAL PRODUCTION Programms im 4. Semester
 
 {% include yt.html id="Wi-ZVGR73X8" title="MEAI.io | Virtual Production Commercial" %}
 
