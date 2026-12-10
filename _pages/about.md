@@ -9,7 +9,7 @@ Hallo, ich bin **Johann**.
 
 Ich bin 23 Jahre alt, wohne derzeit in Mittweida und interessiere mich für alles rund um das Thema Film, Video, Virtual Production etc.
 
-## Was ich mache
+## Ausbildung
 
 Derzeit studiere ich Medientechnik in der Vertiefung Virtual Production im 5. Fachsemester an der Hochschule Mittweida.  
 Außerdem bin oder war ich ehrenamtlich tätig im Technikum Motorsport Mittweida (TMM) und dem Museum meiner Heimatstadt.
