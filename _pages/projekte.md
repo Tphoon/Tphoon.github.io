@@ -102,13 +102,13 @@ Produktion einer fiktiven Werbung im Rahmen des BLACKBOX VIRTUAL PRODUCTION Prog
 **Tätigkeit:** Kameraführung, Schnitt, Kommunikation und Set-Building
 
 {% include tool-badges.html tools="ue5,davinci" %}
-{% include yt.html id="Wi-ZVGR73X8" title="MEAI.io | Virtual Production Commercial" %}
+{% include yt.html id="Wi-ZVGR73X8" title="MEAI.io | Virtual Production Commercial" thumb="/assets/images/foto/Preview2.jpg" %}
 
 ### Wettersendung in Ventuz
 Q2 2026 – Erstellung mehrerer, live-editierbarer Overlays für eine imaginäre Wettersendung in Ventuz 8 im 4. Semester.
 
 {% include tool-badges.html tools="ventuz" %}
-{% include yt.html id="HgjmX_ciHwg" title="Wettersendung in Ventuz" %}
+{% include yt.html id="HgjmX_ciHwg" title="Wettersendung in Ventuz" thumb="/assets/images/foto/Preview1" %}
 
 ---
 
