@@ -19,7 +19,7 @@ Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer 
 
 ## 3. Eingebettete YouTube-Videos
 
-Auf der Seite „Video" sind Videos von YouTube eingebettet (Anbieter: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Die Videos werden erst geladen, wenn sie auf die Schaltfläche im jeweiligen Videofeld klickst. Dafür wird der erweiterte Datenschutzmodus (youtube-nocookie.com) verwendet.
+Auf der Seite „Projekte" sind Videos von YouTube eingebettet (Anbieter: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Die Videos werden erst geladen, wenn sie auf die Schaltfläche im jeweiligen Videofeld klickst. Dafür wird der erweiterte Datenschutzmodus (youtube-nocookie.com) verwendet.
 
 Erst mit deinem Klick stellt ihr Browser eine Verbindung zu YouTube her. Dabei wird mindestens deine IP-Adresse an YouTube übermittelt, und YouTube erfährt, welche Seite du besucht hast. Sind sie bei einem Google-Konto angemeldet, kann YouTube ihr Nutzungsverhalten unter Umständen ihrem Profil zuordnen.
 
