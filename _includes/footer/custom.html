@@ -11,4 +11,19 @@
     iframe.referrerPolicy = 'strict-origin-when-cross-origin';
     box.replaceChild(iframe, btn);
   });
+
+  document.addEventListener('DOMContentLoaded', function () {
+    var hero = document.querySelector('.page__hero--overlay');
+    if (hero && (window.location.pathname === '/' || window.location.pathname === '/index.html')) {
+      var video = document.createElement('video');
+      video.src = '/assets/videos/showreel.mp4';
+      video.poster = '/assets/images/hero.jpg';
+      video.autoplay = true;
+      video.loop = true;
+      video.muted = true;
+      video.playsInline = true;
+      video.className = 'hero-bg-video';
+      hero.prepend(video);
+    }
+  });
 </script>
