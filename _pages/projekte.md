@@ -115,7 +115,7 @@ Q2 2026 – Erstellung mehrerer, live-editierbarer Overlays für eine imaginäre
 ## 3D & Live-Grafik {#3d-live}
 
 ### Erstellung eines 3D-Sets für einen hochschulexternen Kunden
-{% include tool-badges.html tools="ue5,blender,photoshop" %}
+{% include tool-badges.html tools="ue5,git" %}
 {% include gallery id="gallery_serie1" caption="3D-Raum erstellt mit der Unreal Engine 5" %}
 
 ### Einblendungen für das Medienforum Mittweida 2026
@@ -134,5 +134,5 @@ Neben meinem Studium beschäftige ich mich unter anderem auch mit analoger Fotog
 ### Ehrenamt im Museum
 Seit acht Jahren bin ich ehrenamtlich im Museum meiner Heimatstadt tätig. 2022 habe ich dort selbst Bilder für eine eigene Ausstellung koloriert.
 
-{% include tool-badges.html tools="photoshop" %}
+{% include tool-badges.html tools="gimp,davinci" %}
 {% include gallery id="gallery_hobby2" caption="Kolorierte Bilder" %}
