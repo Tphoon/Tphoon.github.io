@@ -7,7 +7,7 @@ locale: "de-DE"
 title: "Johann Kluge"                 # <- ANPASSEN
 title_separator: "-"
 name: "Johann"                  # <- ANPASSEN
-description: "Portfolio: Video, Foto und Hobbys"
+description: "Portfolio: Projekte aus Video, Virtual Production, 3D und Fotografie"
 url: "https://klugesportfolio.de"
 baseurl: ""
 repository: "Tphoon/Tphoon.github.io"
@@ -43,6 +43,7 @@ plugins:
   - jekyll-remote-theme
   - jekyll-include-cache
   - jekyll-sitemap
+  - jekyll-redirect-from
 
 # ---------- Standardwerte ----------
 defaults:
