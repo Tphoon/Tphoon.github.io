@@ -2,7 +2,7 @@
 title: "Über mich"
 permalink: /about/
 author_profile: true
-classes: wide
+classes: about-centered
 ---
 
 Hallo, ich bin **Johann**.
