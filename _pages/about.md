@@ -16,7 +16,7 @@ Außerdem bin oder war ich ehrenamtlich tätig im Technikum Motorsport Mittweida
 
 ## Programme, mit denen ich schon gearbeitet habe
 
-{% include tool-badges.html tools="ue5,blender,maya,davinci,ventuz,photoshop,aftereffects,obs,office" %}
+{% include tool-badges.html tools="ue5,blender,maya,davinci,ventuz,gimp,aftereffects,office" %}
 
 ## Kontakt
 
