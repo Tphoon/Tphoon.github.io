@@ -1,0 +1,22 @@
+{%- assign tool_list = include.tools | split: "," -%}
+<div class="tool-badges">
+  {%- for raw_tool in tool_list -%}
+    {%- assign key = raw_tool | strip -%}
+    {%- case key -%}
+      {%- when "ue5" -%}{%- assign label = "Unreal Engine 5" -%}
+      {%- when "blender" -%}{%- assign label = "Blender" -%}
+      {%- when "maya" -%}{%- assign label = "Maya" -%}
+      {%- when "davinci" -%}{%- assign label = "DaVinci Resolve" -%}
+      {%- when "ventuz" -%}{%- assign label = "Ventuz 8" -%}
+      {%- when "photoshop" -%}{%- assign label = "Photoshop" -%}
+      {%- when "aftereffects" -%}{%- assign label = "After Effects" -%}
+      {%- when "obs" -%}{%- assign label = "OBS Studio" -%}
+      {%- when "office" -%}{%- assign label = "Office" -%}
+      {%- else -%}{%- assign label = key -%}
+    {%- endcase -%}
+    <span class="tool-badge">
+      <img src="/assets/images/icons/{{ key }}.svg" alt="{{ label }}" loading="lazy">
+      <span>{{ label }}</span>
+    </span>
+  {%- endfor -%}
+</div>
