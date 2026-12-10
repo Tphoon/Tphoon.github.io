@@ -364,3 +364,75 @@ hr {
   color: $on-accent;
   text-shadow: 0 1px 8px rgba(0, 0, 0, 0.6);
 }
+
+/* ==========================================================================
+   Showreel-Hintergrundvideo im Hero-Banner
+   ========================================================================== */
+.page__hero--overlay {
+  position: relative;
+  overflow: hidden;
+
+  .hero-bg-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: 0;
+  }
+
+  .wrapper {
+    position: relative;
+    z-index: 2;
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(30, 18, 56, 0.5); /* Dunkler Violett-Schleier für lesbare weiße Schrift */
+    z-index: 1;
+  }
+}
+
+/* ==========================================================================
+   Sprungmarken & Programm-Icons (Badges)
+   ========================================================================== */
+.project-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.tool-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.6rem 0 1.2rem;
+}
+
+.tool-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  background-color: mix($violet, $teal, 10%);
+  border: 1px solid $border-color;
+  color: $violet;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.2;
+
+  img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    margin: 0;
+  }
+}
