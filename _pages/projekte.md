@@ -93,6 +93,18 @@ gallery_hobby2:
     image_path: /assets/images/foto/Kol_3.png
     alt: "Koloriertes Ausstellungsbild 2"
     title: "Koloriertes Ausstellungsbild 2"
+  - url: /assets/images/foto/Kol_4.jpg
+    image_path: /assets/images/foto/Kol_4.jpg
+    alt: "Koloriertes Ausstellungsbild 1"
+    title: "Koloriertes Ausstellungsbild 1"
+  - url: /assets/images/foto/Kol_5.jpg
+    image_path: /assets/images/foto/Kol_5.jpg
+    alt: "Koloriertes Ausstellungsbild 2"
+    title: "Koloriertes Ausstellungsbild 2"
+  - url: /assets/images/foto/Kol_6.jpg
+    image_path: /assets/images/foto/Kol_6.jpg
+    alt: "Koloriertes Ausstellungsbild 2"
+    title: "Koloriertes Ausstellungsbild 2"
 ---
 
 <div class="project-nav">
