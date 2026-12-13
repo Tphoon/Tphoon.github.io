@@ -120,11 +120,12 @@ Die Videos werden erst nach einem Klick von YouTube geladen. Mehr dazu in der [D
 ## Video & Virtual Production {#video}
 
 ### MEAI.io – Virtual Production Commercial
-Produktion einer fiktiven Werbung im Rahmen des BLACKBOX VIRTUAL PRODUCTION Programms im 4. Semester.  
-**Tätigkeit:** Kameraführung, Schnitt, Kommunikation und Set-Building
+Im 4. Semester nahm ich am internationalen BLACKBOX VIRTUAL PRODUCTION-Programm teil, bei dem Studierende aus ganz Europa (u. a. Spanien, Finnland, Kroatien und Portugal) in gemischten Teams eigene Werbespots im hochschuleigenen VP-Studio produzierten. Bei diesem ersten großen Studio-Projekt konnte ich meine Fähigkeiten in Konzeption, Planung, Kameraführung und Schnitt praktisch vertiefen – und gleichzeitig wertvolle Erfahrung in der englischsprachigen Teamarbeit über verschiedene kulturelle Perspektiven hinweg sammeln.
 
 {% include tool-badges.html tools="ue5,davinci" %}
 {% include yt.html id="Wi-ZVGR73X8" title="MEAI.io | Virtual Production Commercial" thumb="/assets/images/foto/Preview2.jpg" %}
+
+**Tätigkeit:** Kameraführung, Schnitt, Kommunikation und Set-Building
 
 ---
 
@@ -136,17 +137,17 @@ Für einen privaten Kunden habe ich in einem Team mit insgesamt acht anderen Stu
 {% include tool-badges.html tools="ue5,blender,gimp" %}
 
 ### 1. Konzept & Referenzfindung
-Als inspiration habe ich mir dafür einen Alten IKEA-Katalog auf einer Archivseite angeschaut, da die Werbung Personen ansprechen sollte, die in den 90er Jahren aufgewachsen sind (Millenials). Im team haben wir dann entschieden das der Raum aus dem Katalog schon das perfekte Setting bietet für das Produkt, und ihn mehr oder weniger Originalgetreu nachzubauen.
+Als inspiration habe ich dafür in alten IKEA-Katalogen aus den 90er-Jahren nach szenisch eigenständigen und ansprechenden Räumen recherchiert. Im Team haben wir dann entschieden das der Raum aus dem Katalog schon das perfekte Setting für das Produkt bietet, und ich begann ihn die groben Proportionen mit einfachen Block-outs in der Unreal Engine 5 nachzubauen.
 
 {% include gallery id="gallery_3d_konzept" caption="Konzept- und Referenzbilder aus der Planungsphase." %}
 
 ### 2. Blockout & Zwischenschritte
-Als nächstes habe ich basierend auf einer Standard-Map den Raum versucht maßgerecht mit Freizugänglichen Assets nachzubauen, hier habe ich mit meinem Team über Git gearbeitet, sodass wir unsere Arbeitsschritte fehlerfrei zusammenfügen konnten.
+Als nächstes habe ich dann begonnen den Raum mit frei-zugänglichen Assets zu füllen, hier habe ich mit meinem Team über Git gearbeitet, sodass wir unsere Arbeitsschritte fehlerfrei zusammenfügen konnten.
 
 {% include gallery id="gallery_3d_wip" caption="Zwischenschritte aus Modeling, Texturing und Lighting." %}
 
 ### 3. Finale Renderings & Video-Einblick
-Im letzten Schritt habe ich nach mehrfacher rücksprache mit dem Kunden das Lighting angepasst und vorher festgelegte Kamerafahrten auf meine Welt angepasst.:
+Im letzten Schritt habe ich nach mehrfacher rücksprache mit dem Kunden das Lighting angepasst und vorher festgelegte Kamerafahrten auf meine Welt angepasst, sodass wir im Finalen Projekt problemlos saubere Übergänge zwischen mehreren Shots meines Raumes und den Räumen der anderen Gruppen setzen konnten.
 
 {% include gallery id="gallery_3d_final" caption="Fertige Renderings des 3D-Raums in der Unreal Engine 5." %}
 
@@ -156,15 +157,14 @@ Im letzten Schritt habe ich nach mehrfacher rücksprache mit dem Kunden das Ligh
 
 ## Kolorierung von Historischen Aufnahmen 
 
-Seit acht Jahren engagiere ich mich ehrenamtlich im Museum meiner Heimatstadt. Aus dieser Arbeit heraus entstand 2022 ein ganz besonderes Herzensprojekt: Für eine eigene Sonderausstellung habe ich historische Schwarz-Weiß-Aufnahmen aus dem Museumsarchiv digital restauriert und detailgetreu nachkoloriert.
+Seit meinem ersten Schülerpraktikum im Jahr 2018 arbeite ich ehrenamtlich im Stadtmuseum meiner Heimatstadt, da mich die, digitalisierten, über 100 Jahre alten Aufnahmen meiner Heimatstadt sehr faszinierten, begann ich 2020 in meiner Freizeit einige dieser Bilder zu Kolorieren und ihnen damit neues Leben einzuhauchen. Das erste Bild (im Video zu sehen) Gefiehl dem Museumsdirektor so gut, das er mich und einen Freund damit beauftragte, ausgewählte Bilder der Stadt zu kolorieren, was darin mündete, dass wir 2022 eine Sonderaustellung zu den Bildern auf die Beine stellen konnten.
 
 {% include tool-badges.html tools="gimp,davinci" %}
 
 {% include yt.html id="wfVS9IoajBs" title="Kolorierung von Historischen Aufnahmen – Ausstellung & Einblick" thumb="/assets/images/foto/Kol_1.png" %}
 
 ### Vom Archivbild zur Ausstellung
-Bei der Nachkolorierung ging es nicht nur um das reine Einfärben, sondern um eine möglichst authentische historische Rekonstruktion. Anhand von Archivunterlagen, historischen Beschreibungen und Vergleichsstücken aus der Sammlung wurden Farbgebungen für Kleidung, Fassaden und Landschaften recherchiert und anschließend in Photoshop in vielen feinen Farbebenen aufgebaut, ohne den analogen Charakter der Originalaufnahmen zu verlieren.
-
+Bei der Nachkolorierung ging es nicht nur um das reine Einfärben, sondern um eine möglichst authentische historische Rekonstruktion. Natürlich hatte ich als Abiturient nicht die Erfahrung und Mittel eines professionellen Historikers jedoch konnte ich viele Objekte durch Fotostudien oder Archivbildern damaliger Kleidung, zumindest objektiv, realistisch nachbilden.
 {% include gallery id="gallery_hobby2" caption="Ausgewählte kolorierte Aufnahmen aus der Ausstellung 2022." %}
 
 ### Vorher-Nachher-Vergleich im Detail
