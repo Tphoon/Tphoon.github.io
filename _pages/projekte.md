@@ -104,6 +104,36 @@ Produktion einer fiktiven Werbung im Rahmen des BLACKBOX VIRTUAL PRODUCTION Prog
 {% include tool-badges.html tools="ue5,davinci" %}
 {% include yt.html id="Wi-ZVGR73X8" title="MEAI.io | Virtual Production Commercial" thumb="/assets/images/foto/Preview2.jpg" %}
 
+---
+
+## Unreal Engine 5
+
+### Erstellung eines 3D-Sets für einen hochschulexternen Kunden
+{% include tool-badges.html tools="ue5,git" %}
+{% include gallery id="gallery_serie1" caption="3D-Raum erstellt mit der Unreal Engine 5" %}
+
+---
+
+## Kolorierung von Historischen Aufnahmen {#kolorierung}
+
+Seit acht Jahren engagiere ich mich ehrenamtlich im Museum meiner Heimatstadt. Aus dieser Arbeit heraus entstand 2022 ein ganz besonderes Herzensprojekt: Für eine eigene Sonderausstellung habe ich historische Schwarz-Weiß-Aufnahmen aus dem Museumsarchiv digital restauriert und detailgetreu nachkoloriert.
+
+{% include tool-badges.html tools="photoshop" %}
+
+{% include yt.html id="DEINE_YOUTUBE_ID" title="Kolorierung von Historischen Aufnahmen – Ausstellung & Einblick" thumb="/assets/images/foto/Kol_1.png" %}
+
+### Vom Archivbild zur Ausstellung
+Bei der Nachkolorierung ging es nicht nur um das reine Einfärben, sondern um eine möglichst authentische historische Rekonstruktion. Anhand von Archivunterlagen, historischen Beschreibungen und Vergleichsstücken aus der Sammlung wurden Farbgebungen für Kleidung, Fassaden und Landschaften recherchiert und anschließend in Photoshop in vielen feinen Farbebenen aufgebaut, ohne den analogen Charakter der Originalaufnahmen zu verlieren.
+
+{% include gallery id="gallery_hobby2" caption="Ausgewählte kolorierte Aufnahmen aus der Ausstellung 2022." %}
+
+### Vorher-Nachher-Vergleich im Detail
+Um den Unterschied zwischen dem historischen Original und der bearbeiteten Fassung direkt greifbar zu machen, zeigt die folgende Animation den schrittweisen Übergang der Kolorierung:
+
+![Vorher-Nachher-Vergleich der Kolorierung](/assets/images/foto/kolorierung.webp){: .align-center style="border-radius: 8px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3); margin-top: 1em; margin-bottom: 1.5em;"}
+
+---
+
 ### Wettersendung in Ventuz
 Q2 2026 – Erstellung mehrerer, live-editierbarer Overlays für eine imaginäre Wettersendung in Ventuz 8 im 4. Semester.
 
@@ -112,11 +142,7 @@ Q2 2026 – Erstellung mehrerer, live-editierbarer Overlays für eine imaginäre
 
 ---
 
-## 3D & Live-Grafik {#3d-live}
-
-### Erstellung eines 3D-Sets für einen hochschulexternen Kunden
-{% include tool-badges.html tools="ue5,git" %}
-{% include gallery id="gallery_serie1" caption="3D-Raum erstellt mit der Unreal Engine 5" %}
+## Live-Grafik in Ventuz
 
 ### Einblendungen für das Medienforum Mittweida 2026
 {% include tool-badges.html tools="ventuz,aftereffects" %}
@@ -131,8 +157,4 @@ Neben meinem Studium beschäftige ich mich unter anderem auch mit analoger Fotog
 
 {% include gallery id="gallery_hobby" caption="Analoge Fotografie" %}
 
-### Ehrenamt im Museum
-Seit acht Jahren bin ich ehrenamtlich im Museum meiner Heimatstadt tätig. 2022 habe ich dort selbst Bilder für eine eigene Ausstellung koloriert.
-
-{% include tool-badges.html tools="gimp,davinci" %}
-{% include gallery id="gallery_hobby2" caption="Kolorierte Bilder" %}
+---
