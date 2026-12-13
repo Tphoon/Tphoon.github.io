@@ -109,8 +109,8 @@ gallery_hobby2:
 
 <div class="project-nav">
   <a href="#video" class="btn btn--primary">Video & Virtual Production</a>
-  <a href="#3d-live" class="btn btn--primary">3D & Live-Grafik</a>
-  <a href="#fotografie" class="btn btn--primary">Fotografie & Ehrenamt</a>
+  <a href="#3d-live" class="btn btn--primary">Live-Grafiken</a>
+  <a href="#fotografie" class="btn btn--primary">Fotoprojekte</a>
 </div>
 
 Die Videos werden erst nach einem Klick von YouTube geladen. Mehr dazu in der [Datenschutzerklärung](/datenschutz/).
@@ -154,7 +154,7 @@ Im letzten Schritt habe ich nach mehrfacher rücksprache mit dem Kunden das Ligh
 
 ---
 
-## Kolorierung von Historischen Aufnahmen {#kolorierung}
+## Kolorierung von Historischen Aufnahmen 
 
 Seit acht Jahren engagiere ich mich ehrenamtlich im Museum meiner Heimatstadt. Aus dieser Arbeit heraus entstand 2022 ein ganz besonderes Herzensprojekt: Für eine eigene Sonderausstellung habe ich historische Schwarz-Weiß-Aufnahmen aus dem Museumsarchiv digital restauriert und detailgetreu nachkoloriert.
 
@@ -174,7 +174,7 @@ Um den Unterschied zwischen dem historischen Original und der bearbeiteten Fassu
 
 ---
 
-### Wettersendung in Ventuz
+### Wettersendung in Ventuz {#3d-live}
 Q2 2026 – Erstellung mehrerer, live-editierbarer Overlays für eine imaginäre Wettersendung in Ventuz 8 im 4. Semester.
 
 {% include tool-badges.html tools="ventuz" %}
