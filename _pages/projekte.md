@@ -79,8 +79,8 @@ gallery_foto_projekt:
     image_path: /assets/images/hobby/000018.JPG
     alt: "Projekt Bild 3"
     title: "Projektaufnahme 3"
-  - url: /assets/images/hobby/0000007.JPG
-    image_path: /assets/images/hobby/0000007.JPG
+  - url: /assets/images/hobby/000007.JPG
+    image_path: /assets/images/hobby/000007.JPG
     alt: "Projekt Bild 4"
     title: "Projektaufnahme 4"
 
@@ -93,12 +93,12 @@ gallery_hobby2:
     image_path: /assets/images/foto/Kol_3.png
     alt: "Koloriertes Ausstellungsbild 2"
     title: "Koloriertes Ausstellungsbild 2"
-  - url: /assets/images/foto/Kol_4.jpg
-    image_path: /assets/images/foto/Kol_4.jpg
-    alt: "Koloriertes Ausstellungsbild 1"
-    title: "Koloriertes Ausstellungsbild 1"
   - url: /assets/images/foto/Kol_5.jpg
     image_path: /assets/images/foto/Kol_5.jpg
+    alt: "Koloriertes Ausstellungsbild 1"
+    title: "Koloriertes Ausstellungsbild 1"
+  - url: /assets/images/foto/Kol_4.jpg
+    image_path: /assets/images/foto/Kol_4.jpg
     alt: "Koloriertes Ausstellungsbild 2"
     title: "Koloriertes Ausstellungsbild 2"
   - url: /assets/images/foto/Kol_6.jpg
