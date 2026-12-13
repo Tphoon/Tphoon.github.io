@@ -19,26 +19,26 @@ gallery_3d_konzept:
     title: "Raumaufteilung und Referenz-Board"
 
 gallery_3d_wip:
-  - url: /assets/images/foto/HeyD_2.png
-    image_path: /assets/images/foto/HeyD_2.png
+  - url: /assets/images/foto/HeyD_10.png
+    image_path: /assets/images/foto/HeyD_10.png
     alt: "Blockout und Modeling-Zwischenschritt"
     title: "Blockout und Asset-Modeling"
-  - url: /assets/images/foto/HeyD_4.png
-    image_path: /assets/images/foto/HeyD_4.png
+  - url: /assets/images/foto/HeyD_9.png
+    image_path: /assets/images/foto/HeyD_9.png
     alt: "Lighting und Material-Setup"
-    title: "Lighting- und Shader-Aufbau in Unreal Engine 5"
+    title: "Platzierung erster Assets und Kundenprodukte"
 
 gallery_3d_final:
   - url: /assets/images/foto/HeyD_6.png
     image_path: /assets/images/foto/HeyD_6.png
     alt: "Finales Rendering Ansicht 1"
     title: "Finales 3D-Set – Ansicht 1"
-  - url: /assets/images/foto/HeyD_9.png
-    image_path: /assets/images/foto/HeyD_9.png
+  - url: /assets/images/foto/HeyD_7.png
+    image_path: /assets/images/foto/HeyD_7.png
     alt: "Finales Rendering Ansicht 2"
     title: "Finales 3D-Set – Ansicht 2"
-  - url: /assets/images/foto/HeyD_10.png
-    image_path: /assets/images/foto/HeyD_10.png
+  - url: /assets/images/foto/HeyD_4.png
+    image_path: /assets/images/foto/HeyD_4.png
     alt: "Finales Rendering Ansicht 3"
     title: "Finales 3D-Set – Detailansicht"
 
@@ -113,22 +113,22 @@ Produktion einer fiktiven Werbung im Rahmen des BLACKBOX VIRTUAL PRODUCTION Prog
 ## Unreal Engine 5
 ## Erstellung eines 3D-Sets für einen hochschulexternen Kunden {#3d-set}
 
-Für einen hochschulexternen Kunden entstand ein vollständiges, fotorealistisches 3D-Environment in der Unreal Engine 5. Vom ersten visuellen Konzept bis zur finalen Ausleuchtung wurde der gesamte Raum digital aufgebaut.
+Für einen privaten Kunden habe ich in einem Team mit insgesamt acht anderen Studenten im 4. Semester ein vollständiges, fotorealistisches 3D-Environment in der Unreal Engine 5 erstellt. 
 
-{% include tool-badges.html tools="ue5,blender,photoshop" %}
+{% include tool-badges.html tools="ue5,blender,gimp" %}
 
 ### 1. Konzept & Referenzfindung
-Als visuelle Grundlage diente ein alter IKEA-Katalog aus den 90er-Jahren. In dieser Phase wurden Stil, Farbpalette, Möbelproportionen sowie die gewünschte Lichtstimmung definiert und in einem Moodboard festgehalten.
+Als inspiration habe ich mir dafür einen Alten IKEA-Katalog auf einer Archivseite angeschaut, da die Werbung Personen ansprechen sollte, die in den 90er Jahren aufgewachsen sind (Millenials). Im team haben wir dann entschieden das der Raum aus dem Katalog schon das perfekte Setting bietet für das Produkt, und ihn mehr oder weniger Originalgetreu nachzubauen.
 
 {% include gallery id="gallery_3d_konzept" caption="Konzept- und Referenzbilder aus der Planungsphase." %}
 
 ### 2. Blockout & Zwischenschritte
-Auf Basis des Konzepts folgte zunächst ein grobes Blockout zur Prüfung der Raumwirkung und Kameraperspektiven. Anschließend wurden die einzelnen Assets modelliert, texturiert und schrittweise in der Unreal Engine 5 zusammengefügt.
+Als nächstes habe ich basierend auf einer Standard-Map den Raum versucht maßgerecht mit Freizugänglichen Assets nachzubauen, hier habe ich mit meinem Team über Git gearbeitet, sodass wir unsere Arbeitsschritte fehlerfrei zusammenfügen konnten.
 
 {% include gallery id="gallery_3d_wip" caption="Zwischenschritte aus Modeling, Texturing und Lighting." %}
 
 ### 3. Finale Renderings & Video-Einblick
-Im letzten Schritt erhielten alle Materialien ihren Feinschliff, bevor die finale Beleuchtung und Post-Processing-Einstellungen umgesetzt wurden. Neben den finalen Standbildern zeigt das Video einen bewegten Rundgang durch das fertige 3D-Set:
+Im letzten Schritt habe ich nach mehrfacher rücksprache mit dem Kunden das Lighting angepasst und vorher festgelegte Kamerafahrten auf meine Welt angepasst.:
 
 {% include gallery id="gallery_3d_final" caption="Fertige Renderings des 3D-Raums in der Unreal Engine 5." %}
 
