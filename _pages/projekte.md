@@ -52,31 +52,41 @@ gallery_serie2:
     alt: "Medienforum Mittweida 2026 Einblendung 2"
     title: "Grafik-Overlay Medienforum Mittweida 2026"
 
-gallery_hobby:
+gallery_foto_inspiration:
   - url: /assets/images/hobby/000001.JPG
     image_path: /assets/images/hobby/000001.JPG
-    alt: "Analoge Fotografie 1"
-    title: "Analoge Fotografie 1"
+    alt: "Inspiration Bild 1"
+    title: "Inspiration 1"
   - url: /assets/images/hobby/000007.JPG
     image_path: /assets/images/hobby/000007.JPG
-    alt: "Analoge Fotografie 2"
-    title: "Analoge Fotografie 2"
+    alt: "Inspiration Bild 2"
+    title: "Inspiration 2"
   - url: /assets/images/hobby/000018.JPG
     image_path: /assets/images/hobby/000018.JPG
-    alt: "Analoge Fotografie 3"
-    title: "Analoge Fotografie 3"
+    alt: "Inspiration Bild 3"
+    title: "Inspiration 3"
   - url: /assets/images/hobby/000025.JPG
     image_path: /assets/images/hobby/000025.JPG
-    alt: "Analoge Fotografie 4"
-    title: "Analoge Fotografie 4"
+    alt: "Inspiration Bild 4"
+    title: "Inspiration 4"
+
+gallery_foto_projekt:
   - url: /assets/images/hobby/000031.JPG
     image_path: /assets/images/hobby/000031.JPG
-    alt: "Analoge Fotografie 5"
-    title: "Analoge Fotografie 5"
+    alt: "Projekt Bild 1"
+    title: "Projektaufnahme 1"
   - url: /assets/images/hobby/000035.JPG
     image_path: /assets/images/hobby/000035.JPG
-    alt: "Analoge Fotografie 6"
-    title: "Analoge Fotografie 6"
+    alt: "Projekt Bild 2"
+    title: "Projektaufnahme 2"
+  - url: /assets/images/hobby/000036.JPG
+    image_path: /assets/images/hobby/000036.JPG
+    alt: "Projekt Bild 3"
+    title: "Projektaufnahme 3"
+  - url: /assets/images/hobby/000037.JPG
+    image_path: /assets/images/hobby/000037.JPG
+    alt: "Projekt Bild 4"
+    title: "Projektaufnahme 4"
 
 gallery_hobby2:
   - url: /assets/images/foto/Kol_1.png
@@ -177,11 +187,13 @@ Q2 2026 – Erstellung mehrerer, live-editierbarer Overlays für eine imaginäre
 ### Inspiration
 Vor zwei Jahren fand ich auf einem Flohmarkt eine kleine Point-And-Shoot Kamera für 10€ (Canon Sure Shot), holte mir einen Film (Kodak Gold 200) und nahm sie mit in den Urlaub und auf ein Formula Student-Event in die Niederlande
 
-{% include gallery id="gallery_hobby" caption="Analoge Fotografie" %}
+{% include gallery id="gallery_foto_inspiration" caption="Inspiration und visuelle Referenzen." %}
 
-Analoge Fotografie inspirierte mich an diesem Punkt sehr, da es für mich einen Gegenpol zur schnellebigen, digitalen Welt darstellt.
+Analoge Fotografie inspirierte mich an diesem Punkt sehr, da es für mich einen Gegenpol zur schnellebigen, digitalen Welt darstellt, nicht nur weil mich jedes Bild am Ende einen höheren Cent-Betrag kostet sondern auch weil die Begrenzung auf 24 oder 36 Bilder dazu führt dass man viel bedachter mit jedem Moment, jeder Szenerie umgeht, welche man einfangen möchte.
 
 ### Das Projekt
-Dieses Jahr hab ich mir dann eine "professionellere" Analoge Kamera gebraucht gekauft (Canon Eos 300V) und angefangen mit ihr und einer breiteren Auswahl an Filmen (Kodak Ultramax 800, 400, Afga APX 400) Bilder zu machen von, für mich, besonderen Lichtstimmungen, Verlassenen Orten und Städten wie Prag zu machen, um mir ein kleines privates Archiv aufzubauen, aus dem ich Inspirationen und Eindrücke für spätere Projekte schöpfen kann.
+Dieses Jahr hab ich mir dann eine "professionellere" Analoge Kamera gebraucht gekauft (Canon Eos 300V) und angefangen mit ihr und einer breiteren Auswahl an Filmen (Kodak Ultramax 800, 400, Afga APX 400) Bilder zu machen von, für mich, besonderen Lichtstimmungen, Verlassenen Orten und Städten wie Prag, um mir ein kleines privates Archiv aufzubauen, aus dem ich Inspirationen und Eindrücke für spätere Projekte schöpfen kann.
+
+{% include gallery id="gallery_foto_projekt" caption="Ergebnisse aus dem analogen Fotoprojekt." %}
 
 ---
