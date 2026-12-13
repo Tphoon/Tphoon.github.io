@@ -13,10 +13,6 @@ gallery_3d_konzept:
     image_path: /assets/images/foto/HeyD_0.png
     alt: "Konzeptvorlage aus einem 90er-IKEA-Katalog"
     title: "Konzept aus einem alten IKEA-Katalog aus den 90ern"
-  - url: /assets/images/foto/HeyD_1.png
-    image_path: /assets/images/foto/HeyD_1.png
-    alt: "Raumkonzept und Layout-Skizze"
-    title: "Raumaufteilung und Referenz-Board"
 
 gallery_3d_wip:
   - url: /assets/images/foto/HeyD_10.png
@@ -53,20 +49,20 @@ gallery_serie2:
     title: "Grafik-Overlay Medienforum Mittweida 2026"
 
 gallery_foto_inspiration:
-  - url: /assets/images/hobby/000001.JPG
-    image_path: /assets/images/hobby/000001.JPG
+  - url: /assets/images/foto/000001.JPG
+    image_path: /assets/images/foto/000001.JPG
     alt: "Inspiration Bild 1"
     title: "Inspiration 1"
-  - url: /assets/images/hobby/000007.JPG
-    image_path: /assets/images/hobby/000007.JPG
+  - url: /assets/images/foto/000009.JPG
+    image_path: /assets/images/foto/000009.JPG
     alt: "Inspiration Bild 2"
     title: "Inspiration 2"
-  - url: /assets/images/hobby/000018.JPG
-    image_path: /assets/images/hobby/000018.JPG
+  - url: /assets/images/foto/000034.JPG
+    image_path: /assets/images/foto/000034.JPG
     alt: "Inspiration Bild 3"
     title: "Inspiration 3"
-  - url: /assets/images/hobby/000025.JPG
-    image_path: /assets/images/hobby/000025.JPG
+  - url: /assets/images/foto/000035.JPG
+    image_path: /assets/images/foto/000035.JPG
     alt: "Inspiration Bild 4"
     title: "Inspiration 4"
 
