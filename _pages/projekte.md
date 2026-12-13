@@ -140,9 +140,9 @@ Im letzten Schritt habe ich nach mehrfacher rücksprache mit dem Kunden das Ligh
 
 Seit acht Jahren engagiere ich mich ehrenamtlich im Museum meiner Heimatstadt. Aus dieser Arbeit heraus entstand 2022 ein ganz besonderes Herzensprojekt: Für eine eigene Sonderausstellung habe ich historische Schwarz-Weiß-Aufnahmen aus dem Museumsarchiv digital restauriert und detailgetreu nachkoloriert.
 
-{% include tool-badges.html tools="photoshop" %}
+{% include tool-badges.html tools="gimp" %}
 
-{% include yt.html id="DEINE_YOUTUBE_ID" title="Kolorierung von Historischen Aufnahmen – Ausstellung & Einblick" thumb="/assets/images/foto/Kol_1.png" %}
+{% include yt.html id="wfVS9IoajBs" title="Kolorierung von Historischen Aufnahmen – Ausstellung & Einblick" thumb="/assets/images/foto/Kol_1.png" %}
 
 ### Vom Archivbild zur Ausstellung
 Bei der Nachkolorierung ging es nicht nur um das reine Einfärben, sondern um eine möglichst authentische historische Rekonstruktion. Anhand von Archivunterlagen, historischen Beschreibungen und Vergleichsstücken aus der Sammlung wurden Farbgebungen für Kleidung, Fassaden und Landschaften recherchiert und anschließend in Photoshop in vielen feinen Farbebenen aufgebaut, ohne den analogen Charakter der Originalaufnahmen zu verlieren.
