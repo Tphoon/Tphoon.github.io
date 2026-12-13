@@ -8,35 +8,39 @@ redirect_from:
 classes: wide
 excerpt: "Eine Auswahl meiner Arbeiten aus Video, Virtual Production, 3D und Fotografie."
 
-gallery_serie1:
+gallery_3d_konzept:
   - url: /assets/images/foto/HeyD_0.png
     image_path: /assets/images/foto/HeyD_0.png
-    alt: "3D-Set IKEA-Katalog 90er Ansicht 1"
+    alt: "Konzeptvorlage aus einem 90er-IKEA-Katalog"
     title: "Konzept aus einem alten IKEA-Katalog aus den 90ern"
-  - url: /assets/images/foto/HeyD_9.png
-    image_path: /assets/images/foto/HeyD_9.png
-    alt: "3D-Set IKEA-Katalog 90er Ansicht 2"
-    title: "Bild 2"
-  - url: /assets/images/foto/HeyD_10.png
-    image_path: /assets/images/foto/HeyD_10.png
-    alt: "3D-Set IKEA-Katalog 90er Ansicht 3"
-    title: "Bild 3"
   - url: /assets/images/foto/HeyD_1.png
     image_path: /assets/images/foto/HeyD_1.png
-    alt: "3D-Set IKEA-Katalog 90er Ansicht 4"
-    title: "Bild 4"
-  - url: /assets/images/foto/HeyD_6.png
-    image_path: /assets/images/foto/HeyD_6.png
-    alt: "3D-Set IKEA-Katalog 90er Ansicht 5"
-    title: "Bild 5"
+    alt: "Raumkonzept und Layout-Skizze"
+    title: "Raumaufteilung und Referenz-Board"
+
+gallery_3d_wip:
   - url: /assets/images/foto/HeyD_2.png
     image_path: /assets/images/foto/HeyD_2.png
-    alt: "3D-Set IKEA-Katalog 90er Ansicht 6"
-    title: "Bild 6"
+    alt: "Blockout und Modeling-Zwischenschritt"
+    title: "Blockout und Asset-Modeling"
   - url: /assets/images/foto/HeyD_4.png
     image_path: /assets/images/foto/HeyD_4.png
-    alt: "3D-Set IKEA-Katalog 90er Ansicht 7"
-    title: "Bild 7"
+    alt: "Lighting und Material-Setup"
+    title: "Lighting- und Shader-Aufbau in Unreal Engine 5"
+
+gallery_3d_final:
+  - url: /assets/images/foto/HeyD_6.png
+    image_path: /assets/images/foto/HeyD_6.png
+    alt: "Finales Rendering Ansicht 1"
+    title: "Finales 3D-Set – Ansicht 1"
+  - url: /assets/images/foto/HeyD_9.png
+    image_path: /assets/images/foto/HeyD_9.png
+    alt: "Finales Rendering Ansicht 2"
+    title: "Finales 3D-Set – Ansicht 2"
+  - url: /assets/images/foto/HeyD_10.png
+    image_path: /assets/images/foto/HeyD_10.png
+    alt: "Finales Rendering Ansicht 3"
+    title: "Finales 3D-Set – Detailansicht"
 
 gallery_serie2:
   - url: /assets/images/foto/Ven_1.png
@@ -107,10 +111,28 @@ Produktion einer fiktiven Werbung im Rahmen des BLACKBOX VIRTUAL PRODUCTION Prog
 ---
 
 ## Unreal Engine 5
+## Erstellung eines 3D-Sets für einen hochschulexternen Kunden {#3d-set}
 
-### Erstellung eines 3D-Sets für einen hochschulexternen Kunden
-{% include tool-badges.html tools="ue5,git" %}
-{% include gallery id="gallery_serie1" caption="3D-Raum erstellt mit der Unreal Engine 5" %}
+Für einen hochschulexternen Kunden entstand ein vollständiges, fotorealistisches 3D-Environment in der Unreal Engine 5. Vom ersten visuellen Konzept bis zur finalen Ausleuchtung wurde der gesamte Raum digital aufgebaut.
+
+{% include tool-badges.html tools="ue5,blender,photoshop" %}
+
+### 1. Konzept & Referenzfindung
+Als visuelle Grundlage diente ein alter IKEA-Katalog aus den 90er-Jahren. In dieser Phase wurden Stil, Farbpalette, Möbelproportionen sowie die gewünschte Lichtstimmung definiert und in einem Moodboard festgehalten.
+
+{% include gallery id="gallery_3d_konzept" caption="Konzept- und Referenzbilder aus der Planungsphase." %}
+
+### 2. Blockout & Zwischenschritte
+Auf Basis des Konzepts folgte zunächst ein grobes Blockout zur Prüfung der Raumwirkung und Kameraperspektiven. Anschließend wurden die einzelnen Assets modelliert, texturiert und schrittweise in der Unreal Engine 5 zusammengefügt.
+
+{% include gallery id="gallery_3d_wip" caption="Zwischenschritte aus Modeling, Texturing und Lighting." %}
+
+### 3. Finale Renderings & Video-Einblick
+Im letzten Schritt erhielten alle Materialien ihren Feinschliff, bevor die finale Beleuchtung und Post-Processing-Einstellungen umgesetzt wurden. Neben den finalen Standbildern zeigt das Video einen bewegten Rundgang durch das fertige 3D-Set:
+
+{% include gallery id="gallery_3d_final" caption="Fertige Renderings des 3D-Raums in der Unreal Engine 5." %}
+
+{% include yt.html id="DEINE_YOUTUBE_ID" title="3D-Set in Unreal Engine 5 – Showcase" thumb="/assets/images/foto/HeyD_6.png" %}
 
 ---
 
