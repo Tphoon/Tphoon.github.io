@@ -152,7 +152,7 @@ Bei der Nachkolorierung ging es nicht nur um das reine Einfärben, sondern um ei
 ### Vorher-Nachher-Vergleich im Detail
 Um den Unterschied zwischen dem historischen Original und der bearbeiteten Fassung direkt greifbar zu machen, zeigt die folgende Animation den schrittweisen Übergang der Kolorierung:
 
-![Vorher-Nachher-Vergleich der Kolorierung](/assets/images/foto/kolorierung.webp){: .align-center style="border-radius: 8px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3); margin-top: 1em; margin-bottom: 1.5em;"}
+![Vorher-Nachher-Vergleich der Kolorierung](/assets/images/foto/Poststraße_Koloriert_Zeitraffer.mov Kolorierung GIF.webp){: .align-center style="border-radius: 8px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3); margin-top: 1em; margin-bottom: 1.5em;"}
 
 ---
 
