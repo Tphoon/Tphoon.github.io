@@ -132,7 +132,7 @@ Im letzten Schritt habe ich nach mehrfacher rücksprache mit dem Kunden das Ligh
 
 {% include gallery id="gallery_3d_final" caption="Fertige Renderings des 3D-Raums in der Unreal Engine 5." %}
 
-{% include yt.html id="DEINE_YOUTUBE_ID" title="3D-Set in Unreal Engine 5 – Showcase" thumb="/assets/images/foto/HeyD_6.png" %}
+{% include yt.html id="eM7ljfBv2m0" title="3D-Set in Unreal Engine 5 – Showcase" thumb="/assets/images/foto/HeyD_5.png" %}
 
 ---
 
