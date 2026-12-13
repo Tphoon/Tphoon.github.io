@@ -75,12 +75,12 @@ gallery_foto_projekt:
     image_path: /assets/images/hobby/000035.JPG
     alt: "Projekt Bild 2"
     title: "Projektaufnahme 2"
-  - url: /assets/images/hobby/000036.JPG
-    image_path: /assets/images/hobby/000036.JPG
+  - url: /assets/images/hobby/000018.JPG
+    image_path: /assets/images/hobby/000018.JPG
     alt: "Projekt Bild 3"
     title: "Projektaufnahme 3"
-  - url: /assets/images/hobby/000037.JPG
-    image_path: /assets/images/hobby/000037.JPG
+  - url: /assets/images/hobby/0000007.JPG
+    image_path: /assets/images/hobby/0000007.JPG
     alt: "Projekt Bild 4"
     title: "Projektaufnahme 4"
 
