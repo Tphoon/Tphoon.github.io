@@ -140,7 +140,7 @@ Im letzten Schritt habe ich nach mehrfacher rücksprache mit dem Kunden das Ligh
 
 Seit acht Jahren engagiere ich mich ehrenamtlich im Museum meiner Heimatstadt. Aus dieser Arbeit heraus entstand 2022 ein ganz besonderes Herzensprojekt: Für eine eigene Sonderausstellung habe ich historische Schwarz-Weiß-Aufnahmen aus dem Museumsarchiv digital restauriert und detailgetreu nachkoloriert.
 
-{% include tool-badges.html tools="gimp" %}
+{% include tool-badges.html tools="gimp,davinci" %}
 
 {% include yt.html id="wfVS9IoajBs" title="Kolorierung von Historischen Aufnahmen – Ausstellung & Einblick" thumb="/assets/images/foto/Kol_1.png" %}
 
@@ -167,16 +167,21 @@ Q2 2026 – Erstellung mehrerer, live-editierbarer Overlays für eine imaginäre
 ## Live-Grafik in Ventuz
 
 ### Einblendungen für das Medienforum Mittweida 2026
-{% include tool-badges.html tools="ventuz,aftereffects" %}
+{% include tool-badges.html tools="ventuz,aftereffects,gimp" %}
 {% include gallery id="gallery_serie2" caption="Pre-roll für den Livestream des Medienforums Mittweida 2026 in Ventuz 8" %}
 
 ---
 
-## Fotografie & Ehrenamt {#fotografie}
+## Project Analogue Archive {#fotografie}
 
-### Analoge Fotografie
-Neben meinem Studium beschäftige ich mich unter anderem auch mit analoger Fotografie.
+### Inspiration
+Vor zwei Jahren fand ich auf einem Flohmarkt eine kleine Point-And-Shoot Kamera für 10€ (Canon Sure Shot), holte mir einen Film (Kodak Gold 200) und nahm sie mit in den Urlaub und auf ein Formula Student-Event in die Niederlande
 
 {% include gallery id="gallery_hobby" caption="Analoge Fotografie" %}
+
+Analoge Fotografie inspirierte mich an diesem Punkt sehr, da es für mich einen Gegenpol zur schnellebigen, digitalen Welt darstellt.
+
+### Das Projekt
+Dieses Jahr hab ich mir dann eine "professionellere" Analoge Kamera gebraucht gekauft (Canon Eos 300V) und angefangen mit ihr und einer breiteren Auswahl an Filmen (Kodak Ultramax 800, 400, Afga APX 400) Bilder zu machen von, für mich, besonderen Lichtstimmungen, Verlassenen Orten und Städten wie Prag zu machen, um mir ein kleines privates Archiv aufzubauen, aus dem ich Inspirationen und Eindrücke für spätere Projekte schöpfen kann.
 
 ---
