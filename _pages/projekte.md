@@ -173,21 +173,18 @@ Um den Unterschied zwischen dem historischen Original und der bearbeiteten Fassu
 ![Vorher-Nachher-Vergleich der Kolorierung](/assets/images/foto/Poststraße_Koloriert_Zeitraffer.mov Kolorierung GIF.webp){: .align-center style="border-radius: 8px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3); margin-top: 1em; margin-bottom: 1.5em;"}
 
 ---
-
-### Wettersendung in Ventuz {#3d-live}
-Q2 2026 – Erstellung mehrerer, live-editierbarer Overlays für eine imaginäre Wettersendung in Ventuz 8 im 4. Semester.
-
-{% include tool-badges.html tools="ventuz" %}
-{% include yt.html id="HgjmX_ciHwg" title="Wettersendung in Ventuz" thumb="/assets/images/foto/Preview1" %}
-
----
-
 ## Live-Grafik in Ventuz
+Am Anfang des vierten Semesters begann ich mit Ventuz ein neues Programm zu lernen, ein vielseitiges Programm mit welchem man verschiedene Einblendungen erstellen und im Live-Betrieb innerhalb eines Studios einblenden kann.
 
 ### Einblendungen für das Medienforum Mittweida 2026
+Das Medienforum Mittweida ist ein renommierter, jährlich von Studierenden der Hochschule Mittweida organisierter Fachkongress rund um aktuelle Trends der Medien- und Kommunikationsbranche. Die Veranstaltung verbindet hochkarätige Panels und Workshops mit professioneller Live-Produktion auf Senderniveau.
+
+Zum Medienforum wurden meine Kenntnisse dann auf die Probe gestellt, ich sollte eine Variable Pre-roll für den Livestream des Events erstellen. Der Fokus lag hierbei darauf, schon bestehende Animationen aus After Effects umzusetzen und über Ventuz eine sinnvolle Abspiellogik zu entwickeln, sowie die Pre-roll live editierbar zu gestalten, sodass die Regie Uhrzeiten, Timer und Ankündigungen mit nur wenigen Klicks in einer Excel-Tabelle bearbeiten konnte ohne direkt das gesamte Layout abändern oder den Live-Betrieb unterbrechen zu müssen.
+
 {% include tool-badges.html tools="ventuz,aftereffects,gimp" %}
 {% include gallery id="gallery_serie2" caption="Pre-roll für den Livestream des Medienforums Mittweida 2026 in Ventuz 8" %}
 
+{% include yt.html id="O8TsJnvXTSM" title="MFMW 2026" thumb="/assets/images/foto/Ven_2.png" %}
 ---
 
 ## Project Analogue Archive {#fotografie}
