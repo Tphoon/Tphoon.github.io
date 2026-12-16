@@ -120,34 +120,32 @@ Die Videos werden erst nach einem Klick von YouTube geladen. Mehr dazu in der [D
 ## Video & Virtual Production {#video}
 
 ### MEAI.io – Virtual Production Commercial
-Im 4. Semester nahm ich am internationalen BLACKBOX VIRTUAL PRODUCTION-Programm teil, bei dem Studierende aus ganz Europa (u. a. Spanien, Finnland, Kroatien und Portugal) in gemischten Teams eigene Werbespots im hochschuleigenen VP-Studio produzierten. Bei diesem ersten großen Studio-Projekt konnte ich meine Fähigkeiten in Konzeption, Planung, Kameraführung und Schnitt praktisch vertiefen – und gleichzeitig wertvolle Erfahrung in der englischsprachigen Teamarbeit über verschiedene kulturelle Perspektiven hinweg sammeln.
+Im 4. Semester nahm ich am internationalen BLACKBOX VIRTUAL PRODUCTION-Programm teil, bei dem Studierende aus ganz Europa (u. a. Spanien, Finnland, Kroatien und Portugal) in gemischten Teams eigene Werbespots im hochschuleigenen VP-Studio produzierten. Bei diesem ersten großen Studioprojekt konnte ich meine Fähigkeiten in Konzeption, Planung, Kameraführung und Schnitt praktisch vertiefen und gleichzeitig wertvolle Erfahrung in der englischsprachigen Teamarbeit über verschiedene kulturelle Perspektiven hinweg sammeln.
 
 {% include tool-badges.html tools="ue5,davinci" %}
 {% include yt.html id="Wi-ZVGR73X8" title="MEAI.io | Virtual Production Commercial" thumb="/assets/images/foto/Preview2.jpg" %}
 
-**Tätigkeit:** Kameraführung, Schnitt, Kommunikation und Set-Building
-
 ---
 
 ## Unreal Engine 5
-## Erstellung eines 3D-Sets für einen hochschulexternen Kunden {#3d-set}
+## Erstellung eines 3D-Sets für einen hochschulexternen Kunden {#3d-live}
 
 Für einen privaten Kunden habe ich in einem Team mit insgesamt acht anderen Studenten im 4. Semester ein vollständiges, fotorealistisches 3D-Environment in der Unreal Engine 5 erstellt. 
 
 {% include tool-badges.html tools="ue5,blender,gimp" %}
 
 ### 1. Konzept & Referenzfindung
-Als inspiration habe ich dafür in alten IKEA-Katalogen aus den 90er-Jahren nach szenisch eigenständigen und ansprechenden Räumen recherchiert. Im Team haben wir dann entschieden das der Raum aus dem Katalog schon das perfekte Setting für das Produkt bietet, und ich begann ihn die groben Proportionen mit einfachen Block-outs in der Unreal Engine 5 nachzubauen.
+Als Inspiration habe ich dafür in alten IKEA-Katalogen aus den 90er-Jahren nach szenisch eigenständigen und ansprechenden Räumen recherchiert. Im Team haben wir dann entschieden, dass der Raum aus dem Katalog schon das perfekte Setting für das Produkt bietet, und ich begann, die groben Proportionen mit einfachen Block-outs in der Unreal Engine 5 nachzubauen.
 
 {% include gallery id="gallery_3d_konzept" caption="Konzept- und Referenzbilder aus der Planungsphase." %}
 
 ### 2. Blockout & Zwischenschritte
-Als nächstes habe ich dann begonnen den Raum mit frei-zugänglichen Assets zu füllen, hier habe ich mit meinem Team über Git gearbeitet, sodass wir unsere Arbeitsschritte fehlerfrei zusammenfügen konnten.
+Als Nächstes habe ich dann begonnen, den Raum mit frei zugänglichen Assets zu füllen; hier habe ich mit meinem Team über Git gearbeitet, sodass wir unsere Arbeitsschritte fehlerfrei zusammenfügen konnten.
 
 {% include gallery id="gallery_3d_wip" caption="Zwischenschritte aus Modeling, Texturing und Lighting." %}
 
 ### 3. Finale Renderings & Video-Einblick
-Im letzten Schritt habe ich nach mehrfacher rücksprache mit dem Kunden das Lighting angepasst und vorher festgelegte Kamerafahrten auf meine Welt angepasst, sodass wir im Finalen Projekt problemlos saubere Übergänge zwischen mehreren Shots meines Raumes und den Räumen der anderen Gruppen setzen konnten.
+Im letzten Schritt habe ich nach mehrfacher Rücksprache mit dem Kunden das Lighting angepasst und vorher festgelegte Kamerafahrten an meine Welt angepasst, sodass wir im finalen Projekt problemlos saubere Übergänge zwischen mehreren Shots meines Raumes und den Räumen der anderen Gruppen setzen konnten.
 
 {% include gallery id="gallery_3d_final" caption="Fertige Renderings des 3D-Raums in der Unreal Engine 5." %}
 
@@ -157,14 +155,15 @@ Im letzten Schritt habe ich nach mehrfacher rücksprache mit dem Kunden das Ligh
 
 ## Kolorierung von Historischen Aufnahmen 
 
-Seit meinem ersten Schülerpraktikum im Jahr 2018 arbeite ich ehrenamtlich im Stadtmuseum meiner Heimatstadt, da mich die, digitalisierten, über 100 Jahre alten Aufnahmen meiner Heimatstadt sehr faszinierten, begann ich 2020 in meiner Freizeit einige dieser Bilder zu Kolorieren und ihnen damit neues Leben einzuhauchen. Das erste Bild (im Video zu sehen) Gefiehl dem Museumsdirektor so gut, das er mich und einen Freund damit beauftragte, ausgewählte Bilder der Stadt zu kolorieren, was darin mündete, dass wir 2022 eine Sonderaustellung zu den Bildern auf die Beine stellen konnten.
+Seit meinem ersten Schülerpraktikum im Jahr 2018 arbeite ich ehrenamtlich im Stadtmuseum meiner Heimatstadt. Da mich die digitalisierten, über 100 Jahre alten Aufnahmen meiner Heimatstadt sehr faszinierten, begann ich 2020 in meiner Freizeit, einige dieser Bilder zu kolorieren und ihnen damit neues Leben einzuhauchen. Das erste Bild (im Video zu sehen) gefiel dem Museumsdirektor so gut, dass er mich und einen Freund damit beauftragte, ausgewählte Bilder der Stadt zu kolorieren, was darin mündete, dass wir 2022 eine Sonderausstellung zu den Bildern auf die Beine stellen konnten.
 
 {% include tool-badges.html tools="gimp,davinci" %}
 
 {% include yt.html id="wfVS9IoajBs" title="Kolorierung von Historischen Aufnahmen – Ausstellung & Einblick" thumb="/assets/images/foto/Kol_1.png" %}
 
 ### Vom Archivbild zur Ausstellung
-Bei der Nachkolorierung ging es nicht nur um das reine Einfärben, sondern um eine möglichst authentische historische Rekonstruktion. Natürlich hatte ich als Abiturient nicht die Erfahrung und Mittel eines professionellen Historikers jedoch konnte ich viele Objekte durch Fotostudien oder Archivbildern damaliger Kleidung, zumindest objektiv, realistisch nachbilden.
+Bei der Nachkolorierung ging es nicht nur um das reine Einfärben, sondern um eine möglichst authentische historische Rekonstruktion. Natürlich hatte ich als Abiturient nicht die Erfahrung und Mittel eines professionellen Historikers, jedoch konnte ich viele Objekte durch Fotostudien oder Archivbilder damaliger Kleidung zumindest objektiv realistisch nachbilden.
+
 {% include gallery id="gallery_hobby2" caption="Ausgewählte kolorierte Aufnahmen aus der Ausstellung 2022." %}
 
 ### Vorher-Nachher-Vergleich im Detail
@@ -174,12 +173,12 @@ Um den Unterschied zwischen dem historischen Original und der bearbeiteten Fassu
 
 ---
 ## Live-Grafik in Ventuz
-Am Anfang des vierten Semesters begann ich mit Ventuz ein neues Programm zu lernen, ein vielseitiges Programm mit welchem man verschiedene Einblendungen erstellen und im Live-Betrieb innerhalb eines Studios einblenden kann.
+Am Anfang des vierten Semesters begann ich, mit Ventuz ein neues Programm zu lernen, ein vielseitiges Programm, mit welchem man verschiedene Einblendungen erstellen und im Live-Betrieb innerhalb eines Studios einblenden kann.
 
 ### Einblendungen für das Medienforum Mittweida 2026
 Das Medienforum Mittweida ist ein renommierter, jährlich von Studierenden der Hochschule Mittweida organisierter Fachkongress rund um aktuelle Trends der Medien- und Kommunikationsbranche. Die Veranstaltung verbindet hochkarätige Panels und Workshops mit professioneller Live-Produktion auf Senderniveau.
 
-Zum Medienforum wurden meine Kenntnisse dann auf die Probe gestellt, ich sollte eine Variable Pre-roll für den Livestream des Events erstellen. Der Fokus lag hierbei darauf, schon bestehende Animationen aus After Effects umzusetzen und über Ventuz eine sinnvolle Abspiellogik zu entwickeln, sowie die Pre-roll live editierbar zu gestalten, sodass die Regie Uhrzeiten, Timer und Ankündigungen mit nur wenigen Klicks in einer Excel-Tabelle bearbeiten konnte ohne direkt das gesamte Layout abändern oder den Live-Betrieb unterbrechen zu müssen.
+Zum Medienforum wurden meine Kenntnisse dann auf die Probe gestellt; ich sollte eine variable Pre-Roll für den Livestream des Events erstellen. Der Fokus lag hierbei darauf, schon bestehende Animationen aus After Effects umzusetzen und über Ventuz eine sinnvolle Abspiellogik zu entwickeln sowie die Pre-Roll live editierbar zu gestalten, sodass die Regie Uhrzeiten, Timer und Ankündigungen mit nur wenigen Klicks in einer Excel-Tabelle bearbeiten konnte, ohne direkt das gesamte Layout abändern oder den Live-Betrieb unterbrechen zu müssen.
 
 {% include tool-badges.html tools="ventuz,aftereffects,gimp" %}
 {% include gallery id="gallery_serie2" caption="Pre-roll für den Livestream des Medienforums Mittweida 2026 in Ventuz 8" %}
@@ -190,14 +189,14 @@ Zum Medienforum wurden meine Kenntnisse dann auf die Probe gestellt, ich sollte 
 ## Project Analogue Archive {#fotografie}
 
 ### Inspiration
-Vor zwei Jahren fand ich auf einem Flohmarkt eine kleine Point-And-Shoot Kamera für 10€ (Canon Sure Shot), holte mir einen Film (Kodak Gold 200) und nahm sie mit in den Urlaub und auf ein Formula Student-Event in die Niederlande
+Vor zwei Jahren fand ich auf einem Flohmarkt eine kleine Point-and-Shoot-Kamera für 10 € (Canon Sure Shot), holte mir einen Film (Kodak Gold 200) und nahm sie mit in den Urlaub und auf ein Formula-Student-Event in die Niederlande.
 
 {% include gallery id="gallery_foto_inspiration" caption="Inspiration und visuelle Referenzen." %}
 
-Analoge Fotografie inspirierte mich an diesem Punkt sehr, da es für mich einen Gegenpol zur schnellebigen, digitalen Welt darstellt, nicht nur weil mich jedes Bild am Ende einen höheren Cent-Betrag kostet sondern auch weil die Begrenzung auf 24 oder 36 Bilder dazu führt dass man viel bedachter mit jedem Moment, jeder Szenerie umgeht, welche man einfangen möchte.
+Analoge Fotografie inspirierte mich an diesem Punkt sehr, da sie für mich einen Gegenpol zur schnelllebigen, digitalen Welt darstellt – nicht nur, weil mich jedes Bild am Ende einen höheren Centbetrag kostet, sondern auch, weil die Begrenzung auf 24 oder 36 Bilder dazu führt, dass man viel bedachter mit jedem Moment und jeder Szenerie umgeht, die man einfangen möchte.
 
 ### Das Projekt
-Dieses Jahr hab ich mir dann eine "professionellere" Analoge Kamera gebraucht gekauft (Canon Eos 300V) und angefangen mit ihr und einer breiteren Auswahl an Filmen (Kodak Ultramax 800, 400, Afga APX 400) Bilder zu machen von, für mich, besonderen Lichtstimmungen, Verlassenen Orten und Städten wie Prag, um mir ein kleines privates Archiv aufzubauen, aus dem ich Inspirationen und Eindrücke für spätere Projekte schöpfen kann.
+Dieses Jahr habe ich mir dann eine „professionellere“ analoge Kamera gebraucht gekauft (Canon EOS 300V) und angefangen, mit ihr und einer breiteren Auswahl an Filmen (Kodak Ultramax 800, 400, Agfa APX 400) Bilder von für mich besonderen Lichtstimmungen, verlassenen Orten und Städten wie Prag zu machen, um mir ein kleines privates Archiv aufzubauen, aus dem ich Inspirationen und Eindrücke für spätere Projekte schöpfen kann.
 
 {% include gallery id="gallery_foto_projekt" caption="Ergebnisse aus dem analogen Fotoprojekt." %}
 
