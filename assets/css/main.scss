@@ -371,34 +371,45 @@ hr {
 .page__hero--overlay {
   position: relative;
   overflow: hidden;
+  padding: 0 !important;
+  aspect-ratio: 16 / 9;
+  min-height: 360px;
+  max-height: 75vh; /* Zeigt deutlich mehr Höhe, ohne den Bildschirm komplett zu sprengen */
 
   .hero-bg-video {
     position: absolute;
-    top: 50%;
-    left: 50%;
-    min-width: 100%;
-    min-height: 100%;
-    width: auto;
-    height: auto;
-    transform: translate(-50%, -50%);
+    inset: 0;
+    width: 100%;
+    height: 100%;
     object-fit: cover;
     z-index: 0;
   }
 
   .wrapper {
-    position: relative;
-    z-index: 2;
-  }
-
-  &::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: rgba(30, 18, 56, 0.5); /* Dunkler Violett-Schleier für lesbare weiße Schrift */
-    z-index: 1;
+    display: none; /* Kein Text mehr im Banner nötig */
   }
 }
 
+.home-intro {
+  text-align: center;
+  max-width: 65ch;
+  margin: 0 auto 2.5rem;
+  padding: 0 1rem;
+}
+
+.home-intro__text {
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.5;
+  margin-bottom: 1.25rem;
+}
+
+.home-intro__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
 /* ==========================================================================
    Sprungmarken & Programm-Icons (Badges)
    ========================================================================== */
