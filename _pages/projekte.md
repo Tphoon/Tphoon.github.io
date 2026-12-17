@@ -128,7 +128,7 @@ Im 4. Semester nahm ich am internationalen BLACKBOX VIRTUAL PRODUCTION-Programm 
 ---
 
 ## Unreal Engine 5
-## Erstellung eines 3D-Sets für einen hochschulexternen Kunden {#3d-live}
+## Erstellung eines 3D-Sets für einen hochschulexternen Kunden
 
 Für einen privaten Kunden habe ich in einem Team mit insgesamt acht anderen Studenten im 4. Semester ein vollständiges, fotorealistisches 3D-Environment in der Unreal Engine 5 erstellt. 
 
